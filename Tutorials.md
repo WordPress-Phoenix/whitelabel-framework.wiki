@@ -1,1 +1,1 @@
-[Removing parent scripts and styles](wiki/tutorials/removing-scripts-and-styles)
+[Removing parent scripts and styles](wiki/removing-scripts-and-styles)
