@@ -1,5 +1,5 @@
 # Floating Social
-The floating social bar provides and easy way for visitors to share content on your website across various social media networks.
+The floating social bar provides and easy way for visitors to share content from your website across various social media networks.
 
 ## Usage
 
