@@ -4,4 +4,4 @@
 - [Removing auto html title tags from pages](removing-title-tags)
 
 ### Features
-- [Floating Social Widget][floating-social]
+- [Floating Social Widget](floating-social)
