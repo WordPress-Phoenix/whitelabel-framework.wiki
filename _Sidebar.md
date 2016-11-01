@@ -4,6 +4,7 @@
 
 - [Removing parent scripts and styles](removing-scripts-and-styles)
 - [Removing auto html title tags from pages](removing-title-tag)
+- [Clean Slate](clean-slate)
 
 **Features**
 - [Floating Social Widget](floating-social)
