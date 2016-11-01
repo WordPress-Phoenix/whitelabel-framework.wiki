@@ -1,0 +1,1 @@
+GPL V2 - Use Github Issues for questions or problems
